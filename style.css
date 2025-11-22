@@ -1,0 +1,103 @@
+
+body {
+  background-color: rgb(245, 240, 170);
+}
+
+h3{
+  color:rgb(220, 179, 75);
+  font-size: 35px;
+  font-family: rubik, helvetica, arial, sans-serif;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2 {
+  color:darkgoldenrod;
+  font-size: 70px;
+  font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  width: 100vw;       /* ocupa el 50% del ancho */
+  margin: 0 auto;    /* lo centra */
+  text-align: center;
+}
+
+p {
+  color:olive;
+font-size: 27px;
+
+}  
+
+.decoracion-enlace{
+  color:green !important;
+  text-decoration: green wavy underline !important;
+}
+
+.subtitulos {
+  font-family: "Bree Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  width: 65vw;
+  margin: 0 auto;
+  text-align:center;
+}
+
+.cosas {
+  font-family: "Bree Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lista-de-meowl {
+  color:rgb(138, 166, 82);
+ font-size: 18px;
+}
+.SDAT {
+  color:black;
+  font-family: "Bree Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* imagenes */
+img{
+  width: 20vw;
+}
+
+#Meowl-Amigos{
+  margin: 15px;
+  padding: 15px;
+  padding-bottom: 5px;
+  background-color: darkgoldenrod;
+  display: block;
+  margin: 0 auto;
+  width: 20vw; /* opcional: tamaño usando vw */  
+}
+
+img{
+  display: block;
+  margin: 0 auto;
+  width: 15vw; /* opcional: tamaño usando vw */
+}
+
+img[alt]{
+  border-radius: 15px ;
+
+}
+
+.bordes-redondeados {
+  border-radius: 20px;
+}
+
+.contenedor-listas {
+  background-color: rgb(206, 206, 181);
+}
+
+.contenedor{
+  text-align: center;
+  
+}
+input{
+  width: 20vw;
+
+}
